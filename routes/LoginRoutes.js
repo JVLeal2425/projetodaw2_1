@@ -6,7 +6,7 @@ const controle = new LoginController();
 
 const caminhobase = 'login/'
 
-router.get('/' + caminhobase + 'log', controle.openAdd)
+router.get('/' + caminhobase + 'log', controle.openLog)
 router.post('/' + caminhobase + 'log', controle.add)
 router.get('/' + caminhobase + 'cadastro', controle.openAdd)
 router.post('/' + caminhobase + 'cadastro', controle.add)

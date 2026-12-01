@@ -19,8 +19,8 @@ export default class SiteController {
         this.jogo_det = async (req, res) => {
           //buscar jogo que tem id que foi passado e devolver somente 1 jogo
           const id = req.params.id
-          const jogo = await Jogo.findById(id) 
-          res.render('site/jogo-detalhes', {jogo});
+          const jogos = await Jogo.findById(id).populate('genero')
+          res.render('site/jogo-detalhes', {jogos});
         };
 
 
